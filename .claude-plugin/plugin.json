@@ -1,0 +1,9 @@
+{
+  "name": "scientific-writing",
+  "version": "1.0.0",
+  "description": "Scientific writing toolkit for biotech and life sciences: structured drafting, editing, and figure/table support for papers, grants, and protocols",
+  "author": {
+    "name": "Dominik Satory"
+  },
+  "keywords": ["scientific-writing", "biotech", "life-sciences", "papers", "grants", "latex", "markdown"]
+}
